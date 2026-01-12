@@ -6,4 +6,4 @@ If your mod consists of a single .pak file, use the Edit Mod Info button to pers
 
 ## Multi-part Mods
 
-If your mod consists of several .pak files, click on Enable Options inside the Modinfo Editor, then, you can rename the display name of every .pak file inside your mod.
+If your mod consists of several .pak files, click on Enable Options inside the Modinfo Editor, then, you can rename the display name of every .pak file inside your mod. This will also enable the "Configure Mod" button.
