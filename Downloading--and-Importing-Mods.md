@@ -8,7 +8,7 @@ There are two ways to import mods into PUM:
 
 ### Drag & Drop
 
-When using Drag & Drop, just drag your mods into the PUM window, and it will detect them to get them set up, be it a .zip, .rar, .7z, or a .pak file.
+When using Drag & Drop, just drag your mods into the PUM window, and it will detect them to get them set up, be it a .zip, .rar, .7z, or a .pak file. This method includes Batch dropping, where all the mods you dropped will get set up at the same time.
 
 ### Manual Install
 
